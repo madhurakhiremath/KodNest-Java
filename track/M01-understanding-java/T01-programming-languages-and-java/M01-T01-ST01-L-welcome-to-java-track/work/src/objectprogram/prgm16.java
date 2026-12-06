@@ -27,5 +27,4 @@ public class prgm16 {
             System.out.println();
         }
     } 
-    
 }
