@@ -13,6 +13,7 @@ public class prgm5 {
                 System.out.print("*");
             }
             System.out.println();
+            
         }
     }
 }
