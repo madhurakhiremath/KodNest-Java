@@ -1,5 +1,5 @@
 package Basic;
-public class Demo6{
+public class Pgm6{
     public static void main(String[] args){
 
         int age=20;

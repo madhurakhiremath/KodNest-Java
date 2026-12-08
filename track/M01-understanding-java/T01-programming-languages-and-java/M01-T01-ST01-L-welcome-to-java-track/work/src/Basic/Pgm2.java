@@ -1,5 +1,5 @@
 package Basic;
-public class Demo2 {
+public class Pgm2 {
     public static void main(String[] args){
         int a = 98765;
         double b;
