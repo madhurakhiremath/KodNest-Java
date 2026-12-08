@@ -1,5 +1,5 @@
 package Conditions;
-public class Demo9 {
+public class Pgm2 {
     public static void main(String[] args){
         int marks = 100;
         if(marks >= 91 && marks <= 100)

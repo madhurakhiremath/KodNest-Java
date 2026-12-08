@@ -1,5 +1,5 @@
 package Conditions;
-public class Demo7 {
+public class Pgm5 {
     public static void main(String[] args) {
         int num = 0;
         if(num>0)

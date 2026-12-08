@@ -1,6 +1,6 @@
 package Scanner;
 import java.util.Scanner;
-public class Pgm20 {
+public class Pgm1 {
     public static void main(String[] args){
         Scanner scan = new Scanner(System.in);
 
@@ -31,5 +31,7 @@ public class Pgm20 {
         System.out.println("Enter boolean value: ");
         boolean g = scan.nextBoolean();
         System.out.println("Boolean value is: " + g);
+
+        scan.close();
     }
 }

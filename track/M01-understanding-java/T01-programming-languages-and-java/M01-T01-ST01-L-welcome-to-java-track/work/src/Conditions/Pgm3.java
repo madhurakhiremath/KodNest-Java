@@ -1,5 +1,5 @@
 package Conditions;
-public class Demo5 {
+public class Pgm3 {
     public static void main(String[] args){
         int a = 20;
         if(a>10)

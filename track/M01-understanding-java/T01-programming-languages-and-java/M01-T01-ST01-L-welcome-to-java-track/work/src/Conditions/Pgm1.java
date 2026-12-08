@@ -1,5 +1,5 @@
 package Conditions;
-public class practice1 {
+public class Pgm1 {
     public static void main(String[] args) {
         // Declared the Hard Cored Values
         String customerName = "Rahul";

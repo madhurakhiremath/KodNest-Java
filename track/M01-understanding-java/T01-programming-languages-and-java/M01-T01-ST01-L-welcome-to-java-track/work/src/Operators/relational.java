@@ -1,7 +1,6 @@
 package Operators;
 public class relational {
-    public static void main(String[] args) {
-
+    public static void main(String[] args){
         System.out.println(63 < 44); // False
         System.out.println(44 > 78);  //False
         System.out.println(55 <= 50); //False

@@ -1,5 +1,5 @@
 package Conditions;
-public class Demo8 {
+public class Pgm6 {
     public static void main(String[] args){
         int num=9;
 

@@ -1,6 +1,6 @@
 package Scanner;
 import java.util.Scanner;
-public class Pgm22 {
+public class Pgm3 {
     public static void main(String[] args){
         Scanner scan = new Scanner(System.in);
         System.out.println("Enter your age: ");
@@ -15,5 +15,7 @@ public class Pgm22 {
         System.out.println("Enter your full name: ");
         String fname = scan.nextLine();
         System.out.println("Enter your name is: " + fname);
+
+        scan.close();
     }
 }
